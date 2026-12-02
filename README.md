@@ -1,30 +1,44 @@
-# Asociación Educativa — React + Vite + Tailwind
+# 🎓 Asociación Educativa — Plataforma de aprendizaje
 
-Listo para `npm i` y correr.
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?logo=framer&logoColor=white)
 
-## Pasos
-1) Instalar:
-```bash
-npm i
+Frontend de una plataforma educativa con contenido por secciones y control de acceso por roles. Desarrollado de forma iterativa en **sprints** (Scrum).
+
+## ✨ Características
+
+- **Autenticación simulada con roles**: `guest`, `student`, `moderator` y `admin`.
+- **Rutas protegidas** con un componente `RequireRole` que restringe secciones según el rol.
+- Secciones: Clases, Videos, Artículos, Cuestionarios, Ejercicios, Simuladores, Foros y Recursos.
+- Cuestionarios y ejercicios interactivos.
+- Componentes de UI reutilizables estilo **shadcn/ui** (Radix Slot + class-variance-authority).
+- Animaciones con **Framer Motion** e íconos de **Lucide**.
+- Diseño responsivo con **Tailwind CSS**.
+
+## 🛠️ Stack
+
+React · TypeScript · Vite · React Router · Tailwind CSS · Framer Motion · Lucide React
+
+## 🗂️ Estructura
+
+```text
+src/
+├── auth/         contexto de autenticación y RequireRole
+├── components/   Navbar, Footer, tarjetas y componentes ui/
+├── routes/       una página por sección
+└── lib/          utilidades (cn)
 ```
 
-2) Correr en dev:
+## 🚀 Cómo ejecutarlo
+
 ```bash
-npm run dev
+npm install
+npm run dev      # servidor de desarrollo
+npm run build    # build de producción
 ```
 
-## Stack
-- React + Vite (TS)
-- TailwindCSS
-- shadcn-style minimal (Button, Card, Input) + cva
-- lucide-react, framer-motion
-- React Router (rutas: /, /videos, /simuladores, /clases, /articulos, /foros, /recursos)
+---
 
-## Alias
-- `@/*` → `src/*` (configurado en Vite y TS)
+## 👤 Autor
 
-## Estructura
-- `src/routes/*` páginas del sitio (HU01–HU06 base).
-- `src/components/ui/*` componentes reutilizables.
-- Footer institucional integrado.
-- Diseño responsive básico.
+**Angel Herrera Zermeño** — Desarrollador de software
+[GitHub @AngelHerreraZe](https://github.com/AngelHerreraZe)
